@@ -87,7 +87,7 @@ h3 {
 .selector {
     display: flex;          
     justify-content: center; 
-    gap: 20px;              
+    gap: 12px;              
     flex-wrap: wrap;        
     width: 100%;            
 }
@@ -97,31 +97,18 @@ h3 {
     font-size: 22px;
     font-weight: 700;
     color: white;
-    padding: 17px 77px;     
     border: none;
-    border-radius: 8px;     
+    border-radius: 8px;
     cursor: pointer;
-    min-width: auto;       
+    width: 200px;
+    height: 60px;
     text-align: center;
-    flex-grow: 0; 
 }
 
 .selector1 {
     display: flex;          
     justify-content: center;     
     width: 100%;            
-}
-
-.btn1 {
-    background-color: black;
-    font-size: 22px;
-    font-weight: 700;
-    color: white;
-    padding: 17px 77px;     
-    border: none;
-    border-radius: 8px;     
-    cursor: pointer;      
-    text-align: center;
 }
 
 .faq-section {
@@ -134,7 +121,7 @@ h3 {
 }
 
 .faq-question {
-        max-width: 690px;
+    max-width: 690px;
     margin: 0 auto; 
     list-style: none;          
     cursor: pointer;
@@ -169,8 +156,6 @@ h3 {
     line-height: 1.25;
 }
 
-
-
 .footer {
     display: flex;
     justify-content: center;
@@ -185,7 +170,7 @@ h3 {
     max-width: 380px;               
 }
 
-.btn2 {
+.btn1 {
     background-color: white;
     font-size: 18px;
     font-weight: 600;
@@ -232,6 +217,7 @@ h3 {
 .bd1 { border-radius: 10px / 10px; }
 .b1 { padding: 17px 31px; }
 .f1 { color: #6f6f6f; }
+.g1 { flex-grow: 0; }
 
 </style>
     
@@ -266,8 +252,8 @@ h3 {
                 <h2 class="sp2">Payment Requests</h2>
                 <h3 class="sp5">Create a QR Code for Scanning with a Solana Wallet</h3>
                 <div class="selector sp6">
-                    <a href="https://netcash.wtf/go/?spl=eurc" target="_blank" rel="noopener noreferrer" title="Open EUR payment app in a new tab"><button class="btn">EUR</button></a>
-                    <a href="https://netcash.wtf/go/?spl=usdc" target="_blank" rel="noopener noreferrer" title="Open USD payment app in a new tab"><button class="btn">USD</button></a>
+                    <a href="https://netcash.wtf/go/?spl=eurc" target="_blank" rel="noopener noreferrer" title="Open EUR payment app in a new tab"><button class="btn g1">EUR</button></a>
+                    <a href="https://netcash.wtf/go/?spl=usdc" target="_blank" rel="noopener noreferrer" title="Open USD payment app in a new tab"><button class="btn g1">USD</button></a>
                 </div>
             </section> 
             <section>
@@ -280,7 +266,7 @@ h3 {
                 </div>
                 <h3 class="sp5">Sign for Printing</h3>  
                 <div class="selector1 sp6">
-                    <a href="assets/s-pay-sign.pdf" target="_blank" rel="noopener noreferrer" title="Solana Pay Sign for Printing"><button class="btn1">PDF</button></a>
+                    <a href="assets/s-pay-sign.pdf" target="_blank" rel="noopener noreferrer" title="Solana Pay Sign for Printing"><button class="btn">PDF</button></a>
                 </div>                
             </section>  
             <section>
@@ -347,9 +333,9 @@ h3 {
             <hr class="line">
             <div class="footer">
             <div class="selector2">
-                    <a href="https://vimeo.com/user258066632" target="_blank" rel="noopener noreferrer" title="Link to Vimeo"><button class="btn2">Vimeo</button></a>
-                    <a href="https://data80hd.substack.com/p/do-you-care-about-transaction-fees" target="_blank" rel="noopener noreferrer" title="Link to Substack"><button class="btn2">Substack</button></a>
-                    <a href="mailto:netzgeld.sol+wtf@gmail.com?subject=Hola" target="_blank" rel="noopener noreferrer" title="Link to Email"><button class="btn2">Email</button></a>
+                    <a href="https://vimeo.com/user258066632" target="_blank" rel="noopener noreferrer" title="Link to Vimeo"><button class="btn1">Vimeo</button></a>
+                    <a href="https://data80hd.substack.com/p/do-you-care-about-transaction-fees" target="_blank" rel="noopener noreferrer" title="Link to Substack"><button class="btn1">Substack</button></a>
+                    <a href="mailto:netzgeld.sol+wtf@gmail.com?subject=Hola" target="_blank" rel="noopener noreferrer" title="Link to Email"><button class="btn1">Email</button></a>
                 </div>
             </div>    
         </footer>
