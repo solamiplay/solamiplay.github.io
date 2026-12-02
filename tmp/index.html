@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>NetCash | Peer-to-Peer Digital Currency Payments</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,500..700&display=swap" rel="stylesheet">
+<style>
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: white;
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    font-size: 18px;
+    line-height: 1.25;   
+    position: relative;
+    overflow-x: hidden;
+}
+
+.header {
+    width: 100%;
+    height: 90px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 10;
+    padding: 0 2rem;                
+}
+
+.header-inner {
+    max-width: 750px;          
+    height: 100%;              
+    margin: 0 auto;              
+    display: flex;
+    justify-content: center;
+    align-items: center;  
+    background-color: #83f396;
+    border-radius: 0 0 10px 10px / 0 0 10px 10px;
+}
+
+.container {
+    max-width: 814px;
+    margin: 0 auto;
+    padding: 123px 2rem 0 2rem;  
+    position: relative;
+}
+
+h2 {
+    font-size: 22px;
+    font-weight: 700;
+    text-align: center;
+}
+
+h3 {
+    font-size: 18px;
+    font-weight: 600;
+    text-align: center;    
+}
+
+.paragraph {
+    max-width: 690px;
+    margin: 0 auto;
+    text-align: center;
+    line-height: auto;
+    color: #191919;
+}
+
+.imgs {
+    max-width: 100%;
+    height: auto;
+    display: block; 
+}
+
+.selector {
+    display: flex;          
+    justify-content: center; 
+    gap: 12px;              
+    flex-wrap: wrap;        
+    width: 100%;            
+}
+
+.btn {
+    display: inline-flex;       
+    align-items: center;         
+    justify-content: center;     
+    text-decoration: none;
+    background-color: black;
+    font-family: inherit;
+    font-size: 22px;
+    font-weight: 700;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    width: 200px;
+    height: 60px;
+}
+
+.selector1 {
+    display: flex;          
+    justify-content: center;     
+    width: 100%;            
+}
+
+.faq-section {
+    width: 100%;
+    margin: 8px 0 24px 0;
+}
+
+.faq-item {
+    padding: 20px 0;
+}
+
+.faq-question {
+    max-width: 690px;
+    margin: 0 auto; 
+    list-style: none;          
+    cursor: pointer;
+    font-weight: 600;
+    color: #111111;
+
+    display: flex;
+    align-items: flex-start;   
+    gap: 16px;                 
+}
+
+.faq-question::-webkit-details-marker {
+    display: none;
+}
+
+.faq-question::before {
+    content: "+";
+    font-weight: 600;
+    width: 14px;              
+    flex-shrink: 0;
+}
+
+.faq-item[open] .faq-question::before {
+    content: "-";
+}
+
+.faq-answer {
+    max-width: 690px;
+    margin: 12px auto 0 auto;  
+    padding-left: 30px; 
+    color: #555555;
+    line-height: 1.25;
+}
+
+.footer {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+
+.selector2 {
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;            
+    width: 100%;                    
+    max-width: 380px;               
+}
+
+.btn1 {
+    display: inline-block;    
+    text-decoration: none;
+    background-color: white;
+    font-family: inherit;
+    font-size: 18px;
+    font-weight: 600;
+    color: #4c4c4c;
+    padding: 28px 20px;     
+    border: none; 
+    cursor: pointer;
+    min-width: auto;       
+    text-align: center;
+    flex-grow: 0; 
+}
+
+.policy {
+    background-color: #f7f7f7;
+    padding: 44px 30px 44px 30px;
+    border-radius: 10px 10px 0 0 / 10px 10px 0 0;
+}
+
+.line {
+    border: none; 
+    background-color: #eaeaea;
+    width: 100%;
+    height: 1px;
+}
+
+.line2 {
+    border: none; 
+    background-color: #e5e5e5;
+    width: 100%;
+    height: 1px;
+}
+
+.logo { width: 176px; height: 25px; background-image: url("assets/logo.svg"); background-size: contain; background-repeat: no-repeat; filter: opacity(90%); }
+.a1 { color: #3bc853; text-decoration: underline; }
+.sp1 { margin-bottom: 24px; }
+.sp2 { margin-bottom: 11px; }
+.sp3 { margin-bottom: 32px; }
+.sp4 { margin-bottom: 27px; }
+.sp5 { margin-bottom: 18px; }
+.sp6 { margin-bottom: 49px; }
+.sp7 { margin-bottom: 6px; }
+.sp8 { margin-bottom: 54px; }
+.sp { margin-bottom: 0; }
+.bd1 { border-radius: 10px / 10px; }
+.b1 { padding: 17px 31px; }
+.f1 { color: #6f6f6f; }
+.g1 { flex-grow: 0; }
+
+</style>
+    
+</head>
+<body>
+
+
+<header class="header">
+    <div class="header-inner">
+        <div class="logo"></div>
+    </div>
+</header>
+
+<div class="container">
+
+        <main>       
+            <section>
+                <h2 class="sp1">Instant Payments with digital Cash</h2>
+                <div class="paragraph sp3">   
+                    <p>
+                        Welcome to our non-profit platform, dedicated to making everyday payments simpler and more affordable through QR codes. We provide a completely free QR code generator that lets you request and accept payments instantly.
+                    </p>
+                </div>
+                <img class="imgs bd1 sp4" src="assets/img1.png" alt="2 Smartphone showing Payment by scanning with Solana Wallet" />           
+                <div class="paragraph sp3">   
+                    <p>
+                        This system uses <a href="https://solana.com/docs/tools/solana-pay" target="_blank" class="a1" title="Solana Pay Website">Solana Pay</a>, a secure technology that allows direct, smartphone-to-smartphone payments using digital cash, which you can easily transfer right into your traditional bank account. Because your money moves directly from the customer to you without a bank or credit card company acting as a middleman, you enjoy near-zero fees and instant deposits.
+                    </p>
+                </div>
+            </section>
+            <section>
+                <h2 class="sp2">Payment Requests</h2>
+                <h3 class="sp5">Create a QR Code for Scanning with a Solana Wallet</h3>
+                <div class="selector sp6">
+                    <a href="https://netcash.wtf/go/?spl=eurc" target="_blank" rel="noopener noreferrer" title="Open EUR payment app in a new tab" class="btn g1">EUR</a>
+                    <a href="https://netcash.wtf/go/?spl=usdc" target="_blank" rel="noopener noreferrer" title="Open USD payment app in a new tab" class="btn g1">USD</a>
+                </div>
+            </section> 
+            <section>
+                <img class="imgs bd1 sp4" src="assets/img2.png" alt="Solana Pay Sign on a Storefront Window" />           
+
+                <div class="paragraph sp4">   
+                    <p>
+                        Do your customers use digital cash? If they have a Solana wallet on their smartphone, they can pay you instantly. Download and print the sign below or <a href="assets/s-pay.svg" target="_blank" class="a1" title="Solana Pay Logo in SVG Format">make your own</a> to let your customers know you accept Solana, and see just how easy digital payments can be for your business.
+                    </p>
+                </div>
+                <h3 class="sp5">Sign for Printing</h3>  
+                <div class="selector1 sp6">
+                    <a href="assets/s-pay-sign.pdf" target="_blank" rel="noopener noreferrer" title="Solana Pay Sign for Printing" class="btn">PDF</a>
+                </div>                
+            </section>  
+            <section>
+                <h2 class="sp2">Wallet Recommendation</h2>
+                <div class="paragraph sp4">   
+                    <p>
+                        We currently recommend using the Backpack wallet. It offers incredibly low transaction costs, with network fees of less than a penny paid entirely by the sender. Quick Note: If you are new to Backpack, you can start accepting and making daily payments right away. No ID verification (KYC) is required to use the basic wallet functions for daily shopping and receiving payments. 
+                    </p>
+                </div>
+                <h3 class="sp5">Install the Backpack Wallet on your mobile Device</h3>
+                <div class="selector sp8">
+                    <a href="https://apps.apple.com/us/app/backpack-trade-invest-earn/id6445964121" target="_blank" rel="noopener noreferrer" title="Backpack Wallet for iOS" class="btn">iOS</a>
+                    <a href="https://play.google.com/store/apps/details?id=app.backpack.mobile" target="_blank" rel="noopener noreferrer" title="Backpack Wallet for Android" class="btn b1">Google Play</a>
+                </div>
+            </section>  
+            <section> 
+                <h2>Frequently Asked Questions</h2>
+
+                <div class="faq-section">
+                <details class="faq-item">
+                    <summary class="faq-question">What is netcash Solana Pay?</summary>
+                    <p class="faq-answer">Netcash is a non-profit, privacy-focused platform that provides a free QR code generator to help businesses accept instant digital cash payments via Solana Pay with zero middleman fees.</p>
+                </details>
+                <hr class="line2">
+                <details class="faq-item">
+                    <summary class="faq-question">Do I need to verify my identity (KYC) to start using netcash?</summary>
+                    <p class="faq-answer">No, you do not need to provide ID verification or undergo KYC checks to use the basic wallet functions for daily shopping and receiving payments.</p>
+                </details> 
+                <hr class="line2">                
+                <details class="faq-item">
+                    <summary class="faq-question">Are there any hidden transaction fees on netcash?</summary>
+                    <p class="faq-answer">No, the netcash platform is completely free, and Solana Pay transactions cost less than a penny, a network fee paid entirely by the sender, not the receiver.</p>
+                </details>  
+                <hr class="line2">                
+                <details class="faq-item">
+                    <summary class="faq-question">How does netcash protect my business and customer data?</summary>
+                    <p class="faq-answer">Netcash operates with 100% privacy, meaning we never store or track your IP address, wallet details, or transaction histories, processing everything transiently in-memory.</p>
+                </details>   
+                <hr class="line2">                
+                <details class="faq-item">
+                    <summary class="faq-question">How do I turn digital cash back into traditional money?</summary>
+                    <p class="faq-answer">You can easily transfer your digital cash payments directly from your Solana wallet right into your traditional bank account with the help of the <a href="https://morsemoney.com" target="_blank" class="a1" title="Link to Morse app">Morse</a> app.</p>
+                </details>  
+                <hr class="line2">                
+                <details class="faq-item">
+                    <summary class="faq-question">Where can I get step-by-step instructions for receiving digital cash payments?</summary>
+                    <p class="faq-answer">A complete beginner-friendly guide is currently in the works, but in the meantime, please feel free to reach out to us via <a href="mailto:netzgeld.sol+wtf@gmail.com?subject=Hi" target="_blank" class="a1" title="Link to Email">email</a> for direct, personal help getting set up or technical support.</p>
+                </details>                                                               
+                </div> 
+
+            </section>             
+            <section class="policy">
+                <h2 class="sp7">100% Privacy-Focused</h2>
+                <h3 class="sp5">No Personal Data Stored or Tracked</h3>
+                <div class="paragraph f1">   
+                    <p>
+                        All transaction validations are processed transiently in-memory. We never log IP addresses, wallets, or transaction histories. We only use strictly necessary functional cookies. These cookies are encrypted and stay on your device. 
+                    </p>
+                </div>
+            </section>                                                                            
+        </main>
+
+        <footer>
+            <hr class="line">
+            <div class="footer">
+            <div class="selector2">
+                    <a href="https://vimeo.com/user258066632" target="_blank" rel="noopener noreferrer" title="Link to Vimeo" class="btn1">Vimeo</a>
+                    <a href="https://data80hd.substack.com/p/do-you-care-about-transaction-fees" target="_blank" rel="noopener noreferrer" title="Link to Substack" class="btn1">Substack</a>
+                    <a href="mailto:netzgeld.sol+wtf@gmail.com?subject=Hola" target="_blank" rel="noopener noreferrer" title="Link to Email" class="btn1">Email</a>
+                </div>
+            </div>    
+        </footer>
+
+    </div>
+</body>
+</html>
